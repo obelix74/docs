@@ -367,9 +367,9 @@
             <p>Automatically tag your photos with AI-powered captions, descriptions, and keywords using Google Gemini
                 AI, OpenAI GPT-4V, or local Ollama models directly in Adobe Lightroom Classic.</p>
             <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-                <a href="https://github.com/obelix74/docs/raw/main/dist/ai-lr-tagimg-v8.10.1.zip"
+                <a href="https://github.com/obelix74/docs/raw/main/dist/ai-lr-tagimg-v8.11.0.zip"
                     class="cta-button">
-                    <i class="fas fa-download"></i> Download Plugin v8.10.1
+                    <i class="fas fa-download"></i> Download Plugin v8.11.0
                 </a>
                 <a href="https://exchange.adobe.com/apps/cc/204294" target="_blank" class="cta-button secondary">
                     <i class="fas fa-store"></i> Adobe Exchange
@@ -487,11 +487,24 @@
             <h2 class="section-title">Release Notes</h2>
             <div style="max-width: 900px; margin: 0 auto;">
 
+                <!-- v8.11.0 -->
+                <div class="release-note">
+                    <div class="release-header">
+                        <h3>Version 8.11.0 - Selective Reprocess &amp; Description Writer</h3>
+                        <span class="version-tag">LATEST</span>
+                    </div>
+                    <p style="color: var(--text-secondary); margin-bottom: 16px;">Released December 8, 2026 - Regenerate only the fields you want, replace keywords instead of adding to them, and keep your instructions when marking AI-tagged photos.</p>
+                    <ul style="padding-left: 20px; color: var(--text-secondary);">
+                        <li><strong>Selective Reprocess:</strong> The results dialog has checkboxes for Title, Keywords, Caption, Headline, Instructions, Copyright and Location. Untick a field and Reprocess leaves it (and your edits) alone, for example to regenerate only a weak caption.</li>
+                        <li><strong>Replace existing keywords:</strong> A new Keyword Options setting removes the keywords already on a photo before adding the AI keywords, so re-tagging doesn't pile up old keywords. It's off by default because it also removes keywords you added yourself.</li>
+                        <li><strong>AiTagger marker in Description Writer:</strong> The marker option now writes the provider and model to the IPTC Description Writer field instead of overwriting Instructions, so both can be saved. If you filter on "Instructions contains AiTagger", switch the filter to Description Writer.</li>
+                    </ul>
+                </div>
+
                 <!-- v8.10.1 -->
                 <div class="release-note">
                     <div class="release-header">
                         <h3>Version 8.10.1 - New Ollama Model Suggestion</h3>
-                        <span class="version-tag">LATEST</span>
                     </div>
                     <p style="color: var(--text-secondary); margin-bottom: 16px;">Released October 28, 2026 - Adds a community-recommended Ollama vision model.</p>
                     <ul style="padding-left: 20px; color: var(--text-secondary);">
@@ -1109,7 +1122,7 @@
         <div class="container">
             <h2 class="section-title">Ready to Transform Your Workflow?</h2>
             <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px;">
-                <a href="https://github.com/obelix74/docs/raw/main/dist/ai-lr-tagimg-v8.10.1.zip"
+                <a href="https://github.com/obelix74/docs/raw/main/dist/ai-lr-tagimg-v8.11.0.zip"
                     class="cta-button">
                     <i class="fas fa-download"></i> Download Latest Version
                 </a>
